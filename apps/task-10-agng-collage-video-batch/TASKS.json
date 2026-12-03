@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "app": "task-10-agng-collage-video-batch",
+  "branch": "app/task-10-agng-collage-video-batch",
+  "task": {
+    "id": 10,
+    "title": "AGNG collage video batch (1,001 videos)",
+    "status": "queued",
+    "priorityLane": "P0-f",
+    "rank": 6,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Priority lane (f). 1,001 videos, no daily caps, 6:10 AM-midnight ET, 10-minute cadence, postmodern Basquiat/Bacon/Warhol feel without any copyrighted work. No execution evidence found in the gleaned window; not started per available records."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
