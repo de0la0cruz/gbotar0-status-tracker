@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "app": "task-04-cosmos-double-ledger",
+  "branch": "app/task-04-cosmos-double-ledger",
+  "task": {
+    "id": 4,
+    "title": "Cosmos blockchain double-ledger write (proposal-gated)",
+    "status": "awaiting-approval",
+    "priorityLane": "P0-b",
+    "rank": 2,
+    "owner": "GbotAR0",
+    "dependencies": [
+      49
+    ],
+    "parallel": true,
+    "refs": [
+      "GAR-61"
+    ],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Priority lane (b). Proposal-only: cosmos-ledger-proposals/proposal-2026-12-02.json (+ .md, double-ledger-schema.json) holds two-fold action+documentation entries for the Master Task List snapshot and the Muse closure. NOTHING has been written to the live chain (Studio cosmos-ledger.jsonl tip seq 3990 at 7:10 PM ET). HOLD stays until Edgar approves. Chain appends stay with the deterministic append_attestation.py, never a model."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
