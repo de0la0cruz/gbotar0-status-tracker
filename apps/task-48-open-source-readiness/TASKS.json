@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "app": "task-48-open-source-readiness",
+  "branch": "app/task-48-open-source-readiness",
+  "task": {
+    "id": 48,
+    "title": "Open-source readiness checklist (license, secret scan, AGNG2 separation)",
+    "status": "queued",
+    "priorityLane": "P2",
+    "rank": 43,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Pre-flight for task \"Open-source application\": secret-pattern scan clean, no AGNG2 files, license choice by Edgar."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
