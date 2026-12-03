@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "app": "task-02-chaucer-cergr-pull",
+  "branch": "app/task-02-chaucer-cergr-pull",
+  "task": {
+    "id": 2,
+    "title": "Chaucer CERG-R(ASe)LDLOMLAN source retrieval from Mac Mini (2.25 GB)",
+    "status": "awaiting-approval",
+    "priorityLane": "P0-a",
+    "rank": 1,
+    "owner": "GbotAR0",
+    "dependencies": [
+      1
+    ],
+    "parallel": true,
+    "refs": [
+      "GAR-59"
+    ],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Top priority lane (a). Source lives at ~/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE on the Mini. Studio has ~800 GB free; the Mini has 911 MiB free, so copy is read-from-Mini, write-to-Studio only, Mini originals untouched. Needs Edgar approval before any copy (AGNG2 tree is separate and quarantined)."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
