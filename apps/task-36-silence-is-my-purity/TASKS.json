@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "app": "task-36-silence-is-my-purity",
+  "branch": "app/task-36-silence-is-my-purity",
+  "task": {
+    "id": 36,
+    "title": "Silence Is My Purity",
+    "status": "queued",
+    "priorityLane": "P2",
+    "rank": 31,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Queued content item. No execution evidence in the gleaned window; status not independently verified."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
