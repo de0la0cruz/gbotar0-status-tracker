@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "app": "task-28-personal-site-blog",
+  "branch": "app/task-28-personal-site-blog",
+  "task": {
+    "id": 28,
+    "title": "Personal website and Seth Godin-style blog on edgar.cruz.com",
+    "status": "queued",
+    "priorityLane": "P2",
+    "rank": 23,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Public professional info plus AGNG Civilization OS posts drawn from the iCloud Canon."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}

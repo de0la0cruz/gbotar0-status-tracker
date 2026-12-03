@@ -1,0 +1,16 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>#28 Personal website and Seth Godin-style blog on edgar.cruz.com</title>
+<style>body{font:15px/1.5 -apple-system,system-ui,sans-serif;margin:0;background:#0f1115;color:#e8e8ea}
+header{padding:18px 24px;border-bottom:1px solid #2a2d36}h1{margin:0;font-size:20px}.sub{color:#9aa0ad;font-size:13px}
+main{padding:18px 24px;max-width:1100px;margin:auto}.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+button{background:#1d212b;color:#e8e8ea;border:1px solid #333847;border-radius:999px;padding:5px 12px;cursor:pointer}button.on{background:#3b5bdb;border-color:#3b5bdb}
+input{background:#1d212b;color:#e8e8ea;border:1px solid #333847;border-radius:8px;padding:6px 10px;width:260px}
+.card{background:#171a21;border:1px solid #2a2d36;border-radius:10px;padding:12px 14px;margin:10px 0}.card h3{margin:0 0 4px;font-size:15px}
+.tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-right:6px;background:#2a2d36}
+.COMPLETE{background:#1f6f43}.OPEN{background:#8a5a00}.blocked{background:#8b1e2d}.awaiting-approval{background:#6a3fa0}.in-progress{background:#1a5fa8}.for-review{background:#0f7a7a}.held{background:#6b6b6b}.queued{background:#3a3f4d}
+.n{color:#9aa0ad;font-size:13px;margin-top:6px}details summary{cursor:pointer;color:#9aa0ad;font-size:13px}pre{white-space:pre-wrap;background:#0b0d11;padding:10px;border-radius:8px}</style><header><h1>#28 Personal website and Seth Godin-style blog on edgar.cruz.com</h1><div class=sub>[OPEN] · priority 23/44 · lane P2</div></header><main>
+<div class=card><span class="tag OPEN">[OPEN]</span><span class="tag queued">queued</span><span class=tag>deps: none</span><span class=tag>parallel: True</span>
+<div class=n>Public professional info plus AGNG Civilization OS posts drawn from the iCloud Canon.</div></div>
+<div class=card><h3>Runbook</h3><ol id=rb><li>Read INSTRUCTIONS.md and REFERENCE.md.</li><li>Confirm dependencies (none) are done or accounted for.</li><li>Run local Ollama check: <code>curl http://127.0.0.1:11434/api/tags</code></li><li>Act write-forward only; log each action for the discerner.</li><li>Update status in master-task-list.json; auto-commit within 5 minutes.</li></ol>
+<div class=n>Tick steps (saved in this browser only):</div><div id=ck></div></div></main>
+<script>const k='rb-28';const s=JSON.parse(localStorage.getItem(k)||'{}');const ck=document.getElementById('ck');
+[...document.querySelectorAll('#rb li')].forEach((li,n)=>{const b=document.createElement('label');b.style.marginRight='12px';b.innerHTML='<input type=checkbox '+(s[n]?'checked':'')+'> '+(n+1);b.firstChild.onchange=e=>{s[n]=e.target.checked;localStorage.setItem(k,JSON.stringify(s))};ck.appendChild(b)});</script></html>
