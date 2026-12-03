@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "app": "task-25-four-host-cleanup-sweep",
+  "branch": "app/task-25-four-host-cleanup-sweep",
+  "task": {
+    "id": 25,
+    "title": "Four-host cleanup sweep (Lane D) execution",
+    "status": "held",
+    "priorityLane": "P1",
+    "rank": 20,
+    "owner": "GbotAR0",
+    "dependencies": [
+      22
+    ],
+    "parallel": false,
+    "refs": [
+      "GAR-44"
+    ],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Audit done. Keep skeleton only; media/caches/backups to Drive within 70 GB; no deletions until verified."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
