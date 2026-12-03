@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "app": "task-33-instagram-to-youtube-reels",
+  "branch": "app/task-33-instagram-to-youtube-reels",
+  "task": {
+    "id": 33,
+    "title": "Instagram-to-YouTube: 50 reels",
+    "status": "queued",
+    "priorityLane": "P2",
+    "rank": 28,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Queued crossposting batch. No execution evidence in the gleaned window; status not independently verified."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
