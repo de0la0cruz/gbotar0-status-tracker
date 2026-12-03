@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "app": "task-19-mini-offload-04-workbench",
+  "branch": "app/task-19-mini-offload-04-workbench",
+  "task": {
+    "id": 19,
+    "title": "Mini offload: 04 Workbench (36.17 GiB) to Studio archive",
+    "status": "in-progress",
+    "priorityLane": "P1",
+    "rank": 14,
+    "owner": "GbotAR0",
+    "dependencies": [
+      8
+    ],
+    "parallel": false,
+    "refs": [
+      "GAR-38"
+    ],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Stream Mini to Studio with gzip -t / tar -tzf integrity check, then Mini cleanup approval."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
