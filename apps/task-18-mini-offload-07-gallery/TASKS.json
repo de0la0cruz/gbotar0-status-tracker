@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "app": "task-18-mini-offload-07-gallery",
+  "branch": "app/task-18-mini-offload-07-gallery",
+  "task": {
+    "id": 18,
+    "title": "Mini offload: 07 Gallery (44 GB aphorisms real extras) to Google Drive",
+    "status": "for-review",
+    "priorityLane": "P1",
+    "rank": 13,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [
+      "GAR-37"
+    ],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Edgar review, then Mini deletion approval only after Drive verification. Counts inside the 70 GB Drive budget (44 GB + 26 GB headroom)."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
