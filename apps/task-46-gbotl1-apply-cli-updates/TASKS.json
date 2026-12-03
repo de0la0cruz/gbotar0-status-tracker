@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "app": "task-46-gbotl1-apply-cli-updates",
+  "branch": "app/task-46-gbotl1-apply-cli-updates",
+  "task": {
+    "id": 46,
+    "title": "GbotL1 APPLY CLI updates",
+    "status": "queued",
+    "priorityLane": "P2",
+    "rank": 41,
+    "owner": "GbotL1",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Owner GbotL1 (latest-in-ai). No execution evidence in the gleaned window; status not independently verified."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
