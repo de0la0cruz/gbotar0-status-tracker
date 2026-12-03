@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "app": "task-07-live-transcript-hardening",
+  "branch": "app/task-07-live-transcript-hardening",
+  "task": {
+    "id": 7,
+    "title": "Live transcript feed hardening",
+    "status": "queued",
+    "priorityLane": "P0-d",
+    "rank": 3,
+    "owner": "GbotAR0",
+    "dependencies": [
+      6
+    ],
+    "parallel": true,
+    "refs": [
+      "GAR-58"
+    ],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Priority lane (d). Follow-ups: keep the 8788 service running across box restarts, auto-ingest saved voice-calls/*.json at call end, swear/recap hooks, authentication on non-loopback binds. Not started."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
