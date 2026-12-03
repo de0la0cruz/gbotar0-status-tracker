@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "app": "task-26-art-shop-crypto-payments",
+  "branch": "app/task-26-art-shop-crypto-payments",
+  "task": {
+    "id": 26,
+    "title": "Art shop crypto payments alongside card checkout",
+    "status": "queued",
+    "priorityLane": "P2",
+    "rank": 21,
+    "owner": "GbotAR0",
+    "dependencies": [
+      27
+    ],
+    "parallel": true,
+    "refs": [],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Add crypto payment option next to card checkout. Payment/purchase setup needs Edgar approval."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
