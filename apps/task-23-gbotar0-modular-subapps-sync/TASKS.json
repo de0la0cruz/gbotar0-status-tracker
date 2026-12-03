@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "app": "task-23-gbotar0-modular-subapps-sync",
+  "branch": "app/task-23-gbotar0-modular-subapps-sync",
+  "task": {
+    "id": 23,
+    "title": "GbotAR0 four-host modular sub-apps and GbotS1/GbotQ1 sync",
+    "status": "in-progress",
+    "priorityLane": "P1",
+    "rank": 18,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [
+      "GAR-47",
+      "GAR-51",
+      "GAR-53"
+    ],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "apps/registry.json lists 8 apps (now 9 with master-task-list). SOP-GitArchitecture and 5-SOP byte-identical sync done; GbotS1 and GbotQ1 sub-apps hold transcripts and queue state."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
