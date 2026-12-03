@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "app": "task-20-mini-offload-agng2-quarantine",
+  "branch": "app/task-20-mini-offload-agng2-quarantine",
+  "task": {
+    "id": 20,
+    "title": "Mini offload: stale ag-ng-2 folder quarantine with audit log",
+    "status": "in-progress",
+    "priorityLane": "P1",
+    "rank": 15,
+    "owner": "GbotAR0",
+    "dependencies": [
+      8
+    ],
+    "parallel": false,
+    "refs": [
+      "GAR-39"
+    ],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "AGNG2 quarantine of stale ag-ng-2 folders with full audit log; active .git and SOURCE untouched."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
