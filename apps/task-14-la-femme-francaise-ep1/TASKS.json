@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "app": "task-14-la-femme-francaise-ep1",
+  "branch": "app/task-14-la-femme-francaise-ep1",
+  "task": {
+    "id": 14,
+    "title": "La Femme Française Episode 1 publishing",
+    "status": "for-review",
+    "priorityLane": "P1",
+    "rank": 10,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "YouTube live and liked. Spotify waiting on an 8-digit email code sent to edgar.delacruz9@icloud.com. Apple Podcasts skipped per skip-2FA rule."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
