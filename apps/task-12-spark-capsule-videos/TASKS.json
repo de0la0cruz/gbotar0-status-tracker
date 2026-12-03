@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "app": "task-12-spark-capsule-videos",
+  "branch": "app/task-12-spark-capsule-videos",
+  "task": {
+    "id": 12,
+    "title": "Spark capsule videos (Daniel voice, paced rate)",
+    "status": "queued",
+    "priorityLane": "P0-f",
+    "rank": 8,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Daniel voice at a paced rate. Queued; no execution evidence in the gleaned window."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
