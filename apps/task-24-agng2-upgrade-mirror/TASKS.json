@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "app": "task-24-agng2-upgrade-mirror",
+  "branch": "app/task-24-agng2-upgrade-mirror",
+  "task": {
+    "id": 24,
+    "title": "ag-ng-2 upgrade / mirror",
+    "status": "queued",
+    "priorityLane": "P1",
+    "rank": 19,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Kept strictly separate from GbotAR0 (rhizomic manifest link only, no shared history). Upgrade/mirror work needs its own approval."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
