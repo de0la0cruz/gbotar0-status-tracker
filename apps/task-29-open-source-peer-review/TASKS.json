@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "app": "task-29-open-source-peer-review",
+  "branch": "app/task-29-open-source-peer-review",
+  "task": {
+    "id": 29,
+    "title": "Open-source application on GitHub for peer review and feedback",
+    "status": "queued",
+    "priorityLane": "P2",
+    "rank": 24,
+    "owner": "GbotAR0",
+    "dependencies": [
+      48
+    ],
+    "parallel": true,
+    "refs": [],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Publish an open-source app for peer review. Creating a separate public repo needs Edgar approval; no secrets, AGNG2 stays out."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
