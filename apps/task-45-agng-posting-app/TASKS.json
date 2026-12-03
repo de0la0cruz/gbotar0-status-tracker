@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "app": "task-45-agng-posting-app",
+  "branch": "app/task-45-agng-posting-app",
+  "task": {
+    "id": 45,
+    "title": "AGNG Posting app",
+    "status": "queued",
+    "priorityLane": "P2",
+    "rank": 40,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Queued; 8-platform sequential posting and rundown SOP applies. No execution evidence in the gleaned window; status not independently verified."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
