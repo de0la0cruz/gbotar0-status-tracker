@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "app": "task-11-agng-pilot-test-video",
+  "branch": "app/task-11-agng-pilot-test-video",
+  "task": {
+    "id": 11,
+    "title": "AGNG pilot test video",
+    "status": "blocked",
+    "priorityLane": "P0-f",
+    "rank": 7,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Priority lane (f). Blocked pending specific pilot inputs and permissions from Edgar."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
