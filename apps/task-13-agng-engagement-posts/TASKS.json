@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "app": "task-13-agng-engagement-posts",
+  "branch": "app/task-13-agng-engagement-posts",
+  "task": {
+    "id": 13,
+    "title": "AGNG engagement posts",
+    "status": "queued",
+    "priorityLane": "P0-f",
+    "rank": 9,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "No-review posts to X, Facebook and Instagram via Codex CLI on the Mac Mini. Mini disk floor (task mini_disk) affects Mini-side work. AGNG posts publish only as videos per social-posting app."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
