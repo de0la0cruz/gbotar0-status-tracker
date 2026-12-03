@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "app": "task-21-mini-offload-agng-unpark",
+  "branch": "app/task-21-mini-offload-agng-unpark",
+  "task": {
+    "id": 21,
+    "title": "Mini offload: .agng/aen-production-unpark 4.2 GB",
+    "status": "in-progress",
+    "priorityLane": "P1",
+    "rank": 16,
+    "owner": "GbotAR0",
+    "dependencies": [
+      8
+    ],
+    "parallel": false,
+    "refs": [
+      "GAR-49"
+    ],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Zip to Studio then Drive, zero delete; Drive upload verification before any cleanup gate."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
