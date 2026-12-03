@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "app": "task-52-per-prompt-governance",
+  "branch": "app/task-52-per-prompt-governance",
+  "task": {
+    "id": 52,
+    "title": "Per-prompt governance: update git tree, master task list, SOPs and MO on every prompt",
+    "status": "in-progress",
+    "priorityLane": "P3",
+    "rank": 44,
+    "owner": "GbotAR0",
+    "dependencies": [
+      50
+    ],
+    "parallel": false,
+    "refs": [
+      "GAR-46"
+    ],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Ongoing. Every prompt or significant action updates the git tree, this list, SOPs and MO; commit by explicit path with a summary; push without force after verification. Use append-task.js --add/--update --commit."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
