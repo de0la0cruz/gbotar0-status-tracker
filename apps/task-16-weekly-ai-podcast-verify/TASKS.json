@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "app": "task-16-weekly-ai-podcast-verify",
+  "branch": "app/task-16-weekly-ai-podcast-verify",
+  "task": {
+    "id": 16,
+    "title": "Weekly AI Updates podcast verification",
+    "status": "for-review",
+    "priorityLane": "P1",
+    "rank": 11,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [
+      "GAR-45"
+    ],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Apple 6841965866, Spotify 2WcO2iGvIJS27vUGMrDZpq, YouTube Ep 1. Awaiting Edgar review of per-platform receipts."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
