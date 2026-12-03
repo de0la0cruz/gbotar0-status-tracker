@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "app": "task-17-gbotar0-pats-studio-sync",
+  "branch": "app/task-17-gbotar0-pats-studio-sync",
+  "task": {
+    "id": 17,
+    "title": "GbotAR0-only GitHub PATs and Studio git sync",
+    "status": "in-progress",
+    "priorityLane": "P1",
+    "rank": 12,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [
+      "GAR-48"
+    ],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Minimum-scope PATs for GbotAR0 only (Contents read/write, Metadata read), stored git-ignored mode 600, never in tracked paths. Studio has an unreviewed local commit that must not be pushed accidentally; pushes use the GitHub connector with explicit paths. AGNG2 tokens/keys (32/62, counts only) stay quarantined in AGNG2."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
