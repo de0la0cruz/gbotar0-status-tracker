@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "app": "task-42-pornotheology-is-dead",
+  "branch": "app/task-42-pornotheology-is-dead",
+  "task": {
+    "id": 42,
+    "title": "Pornotheology-is-dead",
+    "status": "queued",
+    "priorityLane": "P2",
+    "rank": 37,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Queued content item; pornotheologist sub-app exists. No execution evidence in the gleaned window; status not independently verified."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
