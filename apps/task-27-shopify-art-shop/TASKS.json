@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "app": "task-27-shopify-art-shop",
+  "branch": "app/task-27-shopify-art-shop",
+  "task": {
+    "id": 27,
+    "title": "Shopify art shop on edgardelacruz.com",
+    "status": "for-review",
+    "priorityLane": "P2",
+    "rank": 22,
+    "owner": "GbotAR0",
+    "dependencies": [],
+    "parallel": true,
+    "refs": [
+      "GAR-50"
+    ],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Original pastels at $50 plus optional giclee prints; clean apple.com / yeezy.com style. Page updates awaiting Edgar review."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
