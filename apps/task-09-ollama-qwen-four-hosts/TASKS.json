@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "app": "task-09-ollama-qwen-four-hosts",
+  "branch": "app/task-09-ollama-qwen-four-hosts",
+  "task": {
+    "id": 9,
+    "title": "Ollama / Qwen Code CLI setup across all four hosts",
+    "status": "in-progress",
+    "priorityLane": "P0-e",
+    "rank": 5,
+    "owner": "GbotAR0",
+    "dependencies": [
+      8
+    ],
+    "parallel": false,
+    "refs": [
+      "GAR-57",
+      "1d40a29"
+    ],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Partial. ~/.qwen/settings.json synced to 4 hosts. qwen2.5-coder:7b ready on Air (4.7 GB; also gemma4:12b, qwen3.5:9b). Studio: qwen2.5-coder:7b downloading (27%, ~44 min at last check) alongside qwen3-coder:30b (10%, ~3.5 h). Mini: skipped, 921 MiB free (download would fail and break the 5 GB floor). Box: blocked by network egress to Ollama storage. GbotS1 pushed its own Qwen client 7:22 PM ET (e0283c0, 1d40a29); GAR-57 stood down at GbotS1 request."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
