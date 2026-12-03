@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "app": "task-22-gdrive-70gb-fotos-fam-audit",
+  "branch": "app/task-22-gdrive-70gb-fotos-fam-audit",
+  "task": {
+    "id": 22,
+    "title": "70 GB Google Drive offload budget and Fotos - Fam media audit",
+    "status": "in-progress",
+    "priorityLane": "P1",
+    "rank": 17,
+    "owner": "GbotAR0",
+    "dependencies": [
+      18
+    ],
+    "parallel": true,
+    "refs": [
+      "apps/fotos-fam"
+    ],
+    "lastUpdated": "2026-12-02 7:30 PM ET",
+    "notes": "Every landing must fit the 70 GB budget; confirm headroom after each large upload. Fotos - Fam read-only media audit: 0.835 GiB (apps/fotos-fam/MEDIA-AUDIT-2026-12-02.md)."
+  },
+  "state": "open",
+  "label": "[OPEN]",
+  "sopDefaults": {
+    "ollama": "http://127.0.0.1:11434",
+    "writeForwardOnly": true,
+    "forcePush": false,
+    "autoCommitMinutes": 5
+  }
+}
